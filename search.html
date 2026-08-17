@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Search — My Library</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">
+            MY LIBRARY
+        </a>
+
+        <a href="index.html" class="nav-link">
+            MY SHELF
+        </a>
+
+    </nav>
+
+
+    <main class="search-page">
+
+        <section class="search-header">
+
+            <p class="eyebrow">
+                FIND SOMETHING TO READ
+            </p>
+
+            <h1>
+                Search books
+            </h1>
+
+            <form id="searchForm" class="search-form">
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by title..."
+                    autocomplete="off"
+                    required
+                >
+
+                <button type="submit">
+                    SEARCH
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <section class="results-section">
+
+            <div class="results-heading">
+
+                <p id="resultsMessage">
+                    Search for a book to begin.
+                </p>
+
+            </div>
+
+
+            <div
+                id="searchResults"
+                class="search-results">
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

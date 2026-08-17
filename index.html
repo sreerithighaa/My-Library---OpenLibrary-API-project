@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Library</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">MY LIBRARY</a>
+
+        <a href="search.html" class="nav-link">SEARCH</a>
+    </nav>
+
+
+    <main>
+
+        <section class="hero">
+
+            <p class="eyebrow">A PERSONAL COLLECTION</p>
+
+            <h1>
+                Welcome to<br>
+                my library
+            </h1>
+
+            <form id="mainSearchForm" class="main-search">
+                <input
+                    type="text"
+                    id="mainSearchInput"
+                    placeholder="Search for a book..."
+                    autocomplete="off"
+                >
+
+                <button type="submit">
+                    SEARCH
+                </button>
+            </form>
+
+        </section>
+
+
+        <section class="library">
+
+            <div class="library-header">
+
+                <div>
+                    <span id="bookCount">0</span>
+                    <span>BOOKS</span>
+                </div>
+
+                <div class="filters">
+
+                    <button
+                        class="filter active"
+                        data-filter="all">
+                        ALL
+                    </button>
+
+                    <button
+                        class="filter"
+                        data-filter="read">
+                        READ
+                    </button>
+
+                    <button
+                        class="filter"
+                        data-filter="unread">
+                        YET TO READ
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div id="emptyLibrary" class="empty-library">
+
+                <p>Your shelf is empty.</p>
+
+                <a href="search.html">
+                    FIND YOUR FIRST BOOK →
+                </a>
+
+            </div>
+
+
+            <div id="bookshelf" class="bookshelf"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- BOOK MODAL -->
+
+    <div id="bookModal" class="modal hidden">
+
+        <div class="modal-overlay"></div>
+
+        <div class="modal-content">
+
+            <button id="closeModal" class="close-modal">
+                ×
+            </button>
+
+
+            <div class="modal-book">
+
+                <div class="modal-cover-container">
+                    <img
+                        id="modalCover"
+                        class="modal-cover"
+                        src=""
+                        alt="Book cover"
+                    >
+                </div>
+
+
+                <div class="modal-info">
+
+                    <p class="modal-label">BOOK</p>
+
+                    <h2 id="modalTitle"></h2>
+
+                    <p id="modalAuthor" class="modal-author"></p>
+
+                    <p
+                        id="modalDescription"
+                        class="modal-description">
+                    </p>
+
+
+                    <div class="book-status">
+
+                        <p class="section-label">
+                            MY STATUS
+                        </p>
+
+                        <div class="status-buttons">
+
+                            <button
+                                class="status-btn"
+                                data-status="read">
+                                READ
+                            </button>
+
+                            <button
+                                class="status-btn"
+                                data-status="unread">
+                                YET TO READ
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="rating-section">
+
+                        <p class="section-label">
+                            MY RATING
+                        </p>
+
+                        <div id="stars" class="stars">
+
+                            <button data-rating="1">★</button>
+                            <button data-rating="2">★</button>
+                            <button data-rating="3">★</button>
+                            <button data-rating="4">★</button>
+                            <button data-rating="5">★</button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="review-section">
+
+                        <label
+                            for="reviewInput"
+                            class="section-label">
+                            MY REVIEW
+                        </label>
+
+                        <textarea
+                            id="reviewInput"
+                            placeholder="What did you think?"
+                        ></textarea>
+
+                        <button
+                            id="saveReview"
+                            class="save-review">
+                            SAVE REVIEW
+                        </button>
+
+                    </div>
+
+
+                    <button
+                        id="deleteBook"
+                        class="delete-book">
+                        DELETE FROM LIBRARY
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
